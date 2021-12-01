@@ -1,1 +1,1 @@
-###, ###, ### ### ### ### ### ### # [SO, YOU THINKING THEY TYPE THE ALTITUDE?]
+###, ###, ### ### ### ### ### ### # [SO, YOU THINKING THEY TYPE THE ALTITUDE?] IT IS ABOVE GROUBD LEVEL ALTITUDE?
